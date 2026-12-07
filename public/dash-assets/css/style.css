@@ -14,9 +14,9 @@ Author:
     --off-white: #f8f8f8;
     --border-color: #efefef;
     --muted: #181818;
-    --primary: #11a1fd;
-    --primary-light: #11a1fd;
-    --secondary: #272e48;
+    --primary: #e96d0c;
+    --primary-light: #e96d0c;
+    --secondary: #2f3f80;
     --secondary-light: #315f72;
     --danger: #e81a46;
     --danger-light: #ed4b71;
@@ -26,7 +26,7 @@ Author:
     --info-light: #5fc5ff;
     --warning: #ffa000;
     --warning-light: #ffb448;
-    --dark: #272e48;
+    --dark: #2f3f80;
     --dark-light: #122e67;
     --light: #dae0e5;
     --light-light: #d3d9df;
@@ -38,7 +38,7 @@ Author:
     --price: #ff6b50;
     --light-bg: #fbf2f2;
     --txt: #181818;
-    --title-color: #272e48;
+    --title-color: #2f3f80;
 }
 
 * {
@@ -6584,7 +6584,7 @@ ul.colors li #color5 {
 }
 
 ul.colors li #style {
-    background: #11a1fd;
+    background: #e96d0c;
 }
 ul.colors li p {
     cursor: pointer;

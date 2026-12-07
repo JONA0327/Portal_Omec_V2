@@ -15,8 +15,8 @@
 
     <style>
         :root {
-            --secondary: #272e48;
-            --primary: #11a1fd;
+            --secondary: #2f3f80;
+            --primary: #e96d0c;
         }
 
         body { background: #f4f6fb; }
@@ -82,9 +82,6 @@
         .ad-auth-decor-brand { margin-bottom: 28px; }
         .ad-auth-decor-logo {
             max-width: 220px;
-            padding: 16px 22px;
-            background: #fff;
-            border-radius: 12px;
             width: 100%;
             height: auto;
             display: block;
@@ -102,6 +99,11 @@
             line-height: 1.6;
             max-width: 320px;
         }
+        .omec-lema { font-size: 24px; font-weight: 700; line-height: 1.25; }
+        .omec-lema span { display: block; color: #e96d0c; }
+        .omec-lema span + span { color: #80b32a; }
+        .omec-franja { width: 180px; height: 6px; margin: 14px 0 24px; background: linear-gradient(90deg, #fff 0 33%, #80b32a 33% 66%, #e96d0c 66%); }
+
         .ad-auth-content { padding: 56px 56px 48px; }
 
         {{-- El "logo" de cada view (ver login.blade.php, etc.) queda como respaldo para
@@ -171,8 +173,8 @@
                         <circle cx="100" cy="100" r="40" fill="none" stroke="#ffffff" stroke-width="2"/>
                     </svg>
                     <svg class="ad-gear-ring reverse" style="width:180px;height:180px;bottom:-50px;left:-60px;" viewBox="0 0 200 200">
-                        <circle cx="100" cy="100" r="70" fill="none" stroke="#11a1fd" stroke-width="26" stroke-dasharray="14 12"/>
-                        <circle cx="100" cy="100" r="36" fill="none" stroke="#11a1fd" stroke-width="2"/>
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#e96d0c" stroke-width="26" stroke-dasharray="14 12"/>
+                        <circle cx="100" cy="100" r="36" fill="none" stroke="#e96d0c" stroke-width="2"/>
                     </svg>
                     <svg class="ad-gear-ring" style="width:120px;height:120px;bottom:60px;right:10px;" viewBox="0 0 200 200">
                         <circle cx="100" cy="100" r="68" fill="none" stroke="#ffffff" stroke-width="22" stroke-dasharray="12 10"/>
@@ -181,8 +183,10 @@
 
                 <div class="ad-auth-decor-content">
                     <div class="ad-auth-decor-brand">
-                        <img src="{{ asset(rawurlencode('omec logo.png')) }}" alt="OMEC" class="ad-auth-decor-logo">
+                        <img src="{{ asset('omec-logo-claro.png') }}" alt="OMEC" class="ad-auth-decor-logo">
                     </div>
+                    <div class="omec-lema"><span>Mejor Impulso,</span><span>Mejor Vida.</span></div>
+                    <div class="omec-franja" aria-hidden="true"></div>
                     <h3>Portal de Existencias y Precios</h3>
                     <p>Herramienta para clientes y asociados que le permitirá consultar modelos, catálogos y precios de nuestros productos en tiempo real</p>
 

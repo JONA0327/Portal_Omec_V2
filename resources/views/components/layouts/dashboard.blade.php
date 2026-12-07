@@ -19,16 +19,13 @@
          al colapsar (body.mini-sidebar), pero este layout usa un ícono/insignia + texto: sin
          esto, el texto completo "PORTAL TRAMEC" se recorta feo contra el riel de 80px. --}}
     <style>
-        {{-- Logo de OMEC (azul oscuro: va sobre fondo blanco) expandido -- es horizontal (no una marca cuadrada), así
+        {{-- Logo de OMEC (letras blancas, para el fondo azul) expandido -- es horizontal (no una marca cuadrada), así
              que no entra en el riel colapsado de 80px: se oculta ahí nomás (queda el
              botón de expandir solo) hasta que haya una versión cuadrada del logo. --}}
         .logo-wrapper { transition: width .3s, padding .3s; }
         .logo-wrapper .admin-logo { display: flex; align-items: center; gap: 12px; text-align: left; overflow: hidden; }
         .logo-wrapper .brand-logo-full {
             max-width: 168px;
-            padding: 8px 14px;
-            background: #fff;
-            border-radius: 10px;
             width: 100%;
             height: auto;
         }
@@ -136,7 +133,7 @@
         .side-menu-wrap ul.main-menu li > a:hover .icon-menu svg { stroke: var(--white); }
         .side-menu-wrap ul.main-menu li > a:hover .menu-chevron { opacity: .5; }
         .side-menu-wrap ul.main-menu li > a.active {
-            background: rgba(17, 161, 253, .16);
+            background: rgba(233, 109, 12, .16);
             color: var(--white);
             font-weight: 600;
         }
@@ -374,7 +371,7 @@
             border: 2px solid var(--primary); background: #eef7ff; font-weight: 500; border-radius: 999px; padding-left: 18px; padding-right: 18px;
         }
         .filtros-barra .grupo-busqueda .filtro-buscar::placeholder { color: #5b7a99; opacity: 1; }
-        .filtros-barra .grupo-busqueda .filtro-buscar:focus { background: #fff; box-shadow: 0 0 0 3px rgba(17, 161, 253, .25); }
+        .filtros-barra .grupo-busqueda .filtro-buscar:focus { background: #fff; box-shadow: 0 0 0 3px rgba(233, 109, 12, .25); }
         /* Limpiar: botón de color (rojo suave) para que no parezca texto suelto. */
         .sel-item, .sel-todos { width: 16px; height: 16px; min-width: 16px; padding: 0; margin: 0; cursor: pointer; } /* el tema fija input{height:40px} */
         /* Bloquear (productos nuevos): ámbar, para distinguirlo de Registrar (azul) y Dar de baja (rojo). */
@@ -478,7 +475,7 @@
         <aside class="sidebar-wrapper">
             <div class="logo-wrapper">
                 <a href="{{ route('dashboard') }}" class="admin-logo">
-                    <img src="{{ asset(rawurlencode('omec logo.png')) }}" alt="OMEC" class="brand-logo-full logo-full-text">
+                    <img src="{{ asset('omec-logo-claro.png') }}" alt="OMEC" class="brand-logo-full logo-full-text">
                 </a>
 
                 {{-- Para colapsar: solo visible expandido (ver .toggle-btn-expanded más
