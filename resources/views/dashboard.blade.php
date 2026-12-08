@@ -19,7 +19,7 @@
                         <b>Manuales/Catálogos:</b> Permite visualizar la documentación de los productos como manuales, catálogos, dimensiones, etc.<br>
                         @endif
                         <b>Existencias:</b> Podrá encontrar las piezas disponibles en cada almacén activo y su precio de lista.<br><br>
-                        Para soporte o fallas en el portal envíe un correo a info@o-latam.com
+                        Para soporte o fallas en el portal envíe un correo a portal@o-mec.mx
                     </div>
                 </div>
             </div>
