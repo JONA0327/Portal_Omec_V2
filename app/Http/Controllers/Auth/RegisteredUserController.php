@@ -61,6 +61,6 @@ class RegisteredUserController extends Controller
         event(new Registered($user));
 
         // Sin login automático: la cuenta queda pendiente hasta que un administrador la active.
-        return redirect()->route('login')->with('status', 'Registro recibido. Tu cuenta quedará activa cuando un administrador de Tramec la apruebe.');
+        return redirect()->route('login')->with('status', 'Registro recibido. Tu cuenta quedará activa cuando un administrador la apruebe.');
     }
 }

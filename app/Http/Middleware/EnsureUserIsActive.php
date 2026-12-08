@@ -24,7 +24,7 @@ class EnsureUserIsActive
             $request->session()->regenerateToken();
 
             return redirect()->route('login')->withErrors([
-                'email' => 'Tu cuenta está inactiva o pendiente de aprobación. Un administrador de Tramec debe activarla.',
+                'email' => 'Tu cuenta está inactiva o pendiente de aprobación. Un administrador debe activarla.',
             ]);
         }
 

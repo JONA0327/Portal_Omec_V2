@@ -17,10 +17,24 @@ Route::get('/', function () {
     return redirect()->route('login');
 });
 
-// Direcciones del portal anterior (v1): quien las tiene en favoritos llega a la pantalla equivalente.
-Route::redirect('/admin', '/dashboard');
-Route::redirect('/admin/stocks', '/existencias');
-Route::redirect('/admin/products', '/productos');
+// Direcciones del portal OMEC anterior: quien las tiene en favoritos llega a la pantalla equivalente.
+// El orden importa: lo específico antes que el comodín de /admin.
+foreach ([
+    'home' => '/dashboard',
+    'change-password' => '/profile',
+    'password/reset' => '/forgot-password',
+    'document/{resto?}' => '/manuales',
+    'admin/products/{resto?}' => '/productos',
+    'admin/stocks/{resto?}' => '/existencias',
+    'admin/stocks-import' => '/existencias',
+    'admin/warehouses/{resto?}' => '/almacenes',
+    'admin/users/{resto?}' => '/usuarios',
+    'admin/documents/{resto?}' => '/manuales',
+    'admin/profile/{resto?}' => '/profile',
+    'admin/{resto?}' => '/dashboard',
+] as $vieja => $nueva) {
+    Route::redirect($vieja, $nueva)->where('resto', '.*');
+}
 
 Route::get('/dashboard', function () {
     return view('dashboard');
