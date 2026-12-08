@@ -29,7 +29,7 @@ class User extends Authenticatable
     ];
 
     /**
-     * Portal OMEC: el administrador (0) ve todo; el distribuidor (3) solo Inicio y Existencias.
+     * Portal OMEC: el administrador (0) ve todo; el distribuidor (3) Inicio, Existencias y Productos (solo los registrados y enlazados).
      * Sin nivel asignado (pendiente de aprobar) o con un nivel retirado, solo Inicio.
      */
     public function puedeVer(string $modulo): bool
@@ -38,7 +38,7 @@ class User extends Authenticatable
             return true;
         }
 
-        return $this->isAdmin() || ($this->esCliente() && $modulo === 'existencias');
+        return $this->isAdmin() || ($this->esCliente() && in_array($modulo, ['productos', 'existencias'], true));
     }
 
     /** Portal OMEC: la única columna de precio es el Precio de Lista. */

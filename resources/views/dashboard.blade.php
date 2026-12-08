@@ -16,6 +16,8 @@
                         <b>Inicio:</b> Podrá encontrar algunas tablas y nomenclaturas de ayuda de nuestros productos.<br>
                         @if(auth()->user()->puedeVer('productos'))
                         <b>Productos:</b> Consulte por modelo o características y encontrará su precio de lista.<br>
+                        @endif
+                        @if(auth()->user()->puedeVer('manuales'))
                         <b>Manuales/Catálogos:</b> Permite visualizar la documentación de los productos como manuales, catálogos, dimensiones, etc.<br>
                         @endif
                         <b>Existencias:</b> Podrá encontrar las piezas disponibles en cada almacén activo y su precio de lista.<br><br>
